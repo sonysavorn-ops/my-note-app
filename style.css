@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f2f2f7; /* ពណ៌ background របស់ iOS */
+    display: flex;
+    justify-content: center;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 500px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d1d1d6;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #000;
+}
+
+#save-btn {
+    background-color: #007aff; /* ពណ៌ខៀវ iOS */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#note-area {
+    flex: 1;
+    padding: 20px;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    line-height: 1.5;
+    resize: none;
+    background: transparent;
+}
